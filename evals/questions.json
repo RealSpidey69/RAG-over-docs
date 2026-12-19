@@ -1,0 +1,16 @@
+[
+  {"question":"For how many days does Northstar Library lend Wi-Fi hotspots?", "document":"northstar.pdf", "page":1, "evidence":"Northstar Library lends its Wi-Fi hotspots for 14 days.", "gold":"14 days"},
+  {"question":"How long is a Northstar Library laser cutter reservation?", "document":"northstar.pdf", "page":2, "evidence":"A Northstar Library laser cutter reservation lasts 45 minutes.", "gold":"45 minutes"},
+  {"question":"How many hours before a Northstar Library community room booking must you cancel for a deposit refund?", "document":"northstar.pdf", "page":3, "evidence":"Northstar Library refunds a community room deposit when a cancellation arrives at least 72 hours before the booking.", "gold":"72 hours"},
+  {"question":"When does the final Aurora ferry depart from Harbor Central on weekdays?", "document":"harbor-transit.pdf", "page":1, "evidence":"The final Aurora ferry leaves Harbor Central at 21:40 on weekdays.", "gold":"21:40"},
+  {"question":"What do Harbor Transit day passes cost for adults?", "document":"harbor-transit.pdf", "page":2, "evidence":"Harbor Transit day passes cost 8 credits for adults.", "gold":"8 credits"},
+  {"question":"How long before departure must a Harbor Transit passenger reserve a bicycle slot?", "document":"harbor-transit.pdf", "page":3, "evidence":"A Harbor Transit passenger must reserve a bicycle slot 2 hours before departure.", "gold":"2 hours"},
+  {"question":"How long does Cedar Robotics archive field telemetry?", "document":"cedar-handbook.pdf", "page":1, "evidence":"Cedar Robotics archives field telemetry for 180 days.", "gold":"180 days"},
+  {"question":"Which priority does Cedar Robotics assign to a failed calibration station with a working backup?", "document":"cedar-handbook.pdf", "page":2, "evidence":"Cedar Robotics assigns priority P2 to a failed calibration station with a working backup.", "gold":"P2"},
+  {"question":"How often is the Cedar Robotics lab access refresher required?", "document":"cedar-handbook.pdf", "page":3, "evidence":"The Cedar Robotics lab access refresher is required every 12 months.", "gold":"12 months"},
+  {"question":"How long can a Northstar Library member borrow regular books?", "document":"northstar.pdf", "page":1, "evidence":"Regular books can be borrowed for 28 days.", "gold":"28 days"},
+  {"question":"When does the final vehicle ferry to Beacon Island leave on weekdays?", "document":"harbor-transit.pdf", "page":1, "evidence":"The final vehicle ferry to Beacon Island leaves at 20:15 on weekdays.", "gold":"20:15"},
+  {"question":"How often is the Cedar Robotics battery handling refresher required?", "document":"cedar-handbook.pdf", "page":3, "evidence":"The battery handling refresher is required every 6 months.", "gold":"6 months"},
+  {"question":"What is the boiling point of mercury?", "gold":null},
+  {"question":"What is the diameter of Neptune?", "gold":null}
+]
